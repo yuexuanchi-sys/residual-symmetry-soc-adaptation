@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: >-
+  If you use these data, cite the accompanying manuscript and the original
+  NASA PCoE and LG 18650HG2 data sources.
+title: >-
+  Supplementary Battery Data for Manuscript 4502089
+type: dataset
+version: 1.0.0
+date-released: 2026-08-27
+authors:
+  - family-names: Ding
+    given-names: Li
+    affiliation: School of Science, Xi'an Technological University
+  - family-names: Shi
+    given-names: Hua
+    affiliation: School of Science, Xi'an Technological University
+  - family-names: Yang
+    given-names: Kuan
+    affiliation: School of Science, Xi'an Technological University
+abstract: >-
+  NASA PCoE and LG 18650HG2 measurements accompanying manuscript 4502089.
+  The repository contains data and provenance documentation only.
+keywords:
+  - lithium-ion battery
+  - state of charge
+  - battery ageing
+  - NASA PCoE
+  - LG 18650HG2
+
